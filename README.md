@@ -1,6 +1,15 @@
-Algologic: Full-Stack AI Algorithm Visualizer
+# AlgoLogic — AI Algorithm Visualizer
 
 An intelligent, full-stack MERN application that uses Google Gemini AI to dynamically generate and visualize complex algorithms and system concepts.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  U[React visualizer] --> A[Express API]
+  A --> M[(MongoDB)]
+  A --> G[Gemini API]
+```
 
 ## 🚀 How to Run
 
@@ -58,3 +67,7 @@ An intelligent, full-stack MERN application that uses Google Gemini AI to dynami
 - **Backend**: Node.js, Express, TypeScript.
 - **Database**: MongoDB, Mongoose.
 - **AI**: Google Gemini Pro via `@google/generative-ai`.
+
+## Limitations
+
+AI-generated explanations and visualizations may contain errors; compare them against authoritative algorithms references. Keep API keys server-side, configure usage limits before exposing the service publicly, and do not commit `.env`.
